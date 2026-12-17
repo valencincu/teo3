@@ -1,0 +1,21 @@
+{
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": false,
+  "defaultViewMode": "preview",
+  "strictLineBreaks": true,
+  "attachmentFolderPath": "Figuras",
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": true,
+  "showLineNumber": true,
+  "spellcheck": false,
+  "propertiesInDocument": "source",
+  "useTab": true,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 57
+  }
+}

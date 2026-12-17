@@ -1,0 +1,17 @@
+{
+  "cssTheme": "",
+  "baseFontSize": 18,
+  "enabledCssSnippets": [
+    "preview",
+    "wide-tables",
+    "headings",
+    "center-images"
+  ],
+  "theme": "obsidian",
+  "interfaceFontFamily": "Ubuntu",
+  "textFontFamily": "Ubuntu",
+  "showViewHeader": false,
+  "showRibbon": true,
+  "baseFontSizeAction": true,
+  "accentColor": "#bebebe"
+}
